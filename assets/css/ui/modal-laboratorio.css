@@ -1,0 +1,146 @@
+/*Estilos para los modales popover-popups de la subpagina "El Laboratorio"*/
+
+#lab-popover-info {
+    position: absolute;
+    z-index: 1040;
+}
+
+.lab-modal-pop{
+    
+    
+    width: 80%;
+    height: auto;
+    min-width: 80%;
+    border: none;
+    
+    visibility: hidden;
+    background: transparent;
+
+    transition: opacity 0.4s ease-in-out, visibility 0.4s ease-in-out;
+    
+}
+
+@media (max-width: 768px) {
+
+    #lab-popover-info {
+        position: fixed;
+
+        width: 100vw; 
+        height: 100vh; 
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        z-index: 1070; 
+        
+
+       
+    }
+
+    .lab-pop-cont{
+
+        height: 90%;
+        max-height: 90%;
+        width: 90%;
+
+        flex-direction: column !important;
+        
+    }
+
+    .lab-pop-cont-item{
+        padding: 20px !important;
+    }
+
+     .lab-pop-cont-img{
+        
+        padding-bottom: 0px !important;
+        max-height: 40% !important;
+    }
+}
+
+
+.mostrar-modal{
+    visibility: visible;
+    opacity: 1;
+}
+
+
+.lab-pop-cont{
+
+    border-radius: 20px;
+
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction:row;
+    justify-content: center;
+
+    background: rgb(0, 0, 0);
+
+    transform: scale(0.9); 
+    transition: transform 2s ease-in-out;
+}
+
+
+.lab-pop-cont-item{
+
+    padding: 40px;
+    max-height: 50%;
+
+    box-sizing: border-box;
+    
+    justify-content: center;
+    
+    
+}
+
+.lab-pop-cont-text{
+
+    flex-basis: 60% !important;
+    flex-grow: 1;
+    flex-shrink: 1;
+    
+    overflow-wrap: break-word;
+    white-space: normal;
+
+    overflow-y: scroll;
+    scrollbar-width: none;
+    
+}
+
+.lab-pop-cont-img{
+
+    display: flex;
+
+    flex-basis: 30% !important;
+    flex-grow: 1;
+    flex-shrink: 1;
+
+    border-radius: 10px;
+
+}
+
+
+.lab-pop-cont-img img{
+
+    max-width: 100%;
+
+    border-radius: 10px;
+
+    object-fit: cover;   
+}
+
+.lab-pop-cont-text h2{
+    font-family:'FF Good Pro';
+    font-weight: lighter;
+    font-size: clamp(0.8rem, 2vw, 1.5rem);
+    color: white;
+}
+
+.lab-pop-cont-text p{
+    font-family:'FF Good Pro';
+    text-align: justify;
+    font-weight: lighter;
+    font-size: clamp(0.6rem, 2vw, 1.1rem) !important;
+    color: white;
+}

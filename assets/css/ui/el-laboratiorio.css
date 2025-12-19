@@ -1,0 +1,238 @@
+.lab-container{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 10vh auto 1fr;
+    
+    grid-template-areas:
+
+        "header header header header"
+        "main main main main"
+        "footer footer footer footer"
+    ;
+
+}
+
+
+@media (max-width: 768px){
+    .lab-container{
+        grid-template-rows: 15vh auto 1fr;
+    }
+}
+
+.lab-container header{
+    grid-area: header;
+    background: rgb(0, 0, 0);
+    top:0;
+}
+
+.lab-container main{
+    grid-area: main;
+    background: rgb(255, 255, 255);
+   
+
+}
+
+.lab-container footer{
+    grid-area: footer;
+    background: rgb(255, 255, 255);
+    padding: 10px;
+    align-content: center;
+}
+
+
+/*/////////////////////////////////////////////////////////////////////////////////*/
+
+.lab-container-info{
+
+    background: white;
+     
+}
+
+
+
+#el-laboratorio{
+    scroll-margin-top: 120px; /*evita que el navbar cubra la seccion*/
+}
+
+.main-Info{
+    margin: 3%;
+    padding: 3%;
+    
+}
+
+.secondary-info{
+    align-content: center;
+    justify-content: center;
+    background-color: rgb(229, 73, 0);
+    height: 200px;
+}
+
+
+.lab-container-cards{
+
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    padding: 0;
+    justify-items: center;
+   
+}
+
+
+.lab-container-cards .cards-grid{
+    justify-content: center;
+     display: grid;
+     grid-template-columns: repeat(
+        auto-fit,
+        minmax(120px,1fr)
+     );
+     
+
+    max-width: 95%;
+    gap: 20px;
+}
+
+@media (width>768px) {
+    .lab-container-cards .cards-grid{grid-template-columns: repeat(
+        auto-fit,
+        minmax(320px,1fr)
+     )
+    }
+     .lab-container-cards .cards-grid .cards-item{
+        min-height: 520px;
+        padding: 30px;
+     }
+
+}
+
+
+.lab-container-cards .cards-item{
+
+    box-sizing: border-box;
+    
+    padding: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    flex-wrap: nowrap;
+
+    box-shadow: 
+    1px 1px 5px 3px rgba(100, 100, 200, 0.5);
+
+    background-color: white;
+
+    border-radius: 10px;
+    min-height: 220px;
+}
+
+
+
+.lab-container-cards .cards-item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    box-sizing: border-box;
+    flex-grow: 2;
+}
+
+.lab-container-cards .cards-item h4{
+    align-content: center;
+    margin: 10px;
+    padding:0;
+    flex-basis: 10%;
+    flex-grow: 1;
+}
+
+.lab-container-cards .cards-item button{
+    height: 15%;
+    width: 100%;
+    border-radius: 10px;
+
+    background-color: black;
+    color: white;
+
+    flex-shrink: 1;
+    flex-grow: 1;
+
+
+    font-family: "Source Sans 3", sans-serif;   
+    font-size: clamp(0.5rem, 2vw, 1rem);
+    text-align: center;
+   
+}
+
+.lab-container-cards .cards-item button:hover{
+   background-color: rgb(175, 89, 3);
+   text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.6);
+   transform: translateY(-3px);
+}
+
+
+
+
+
+
+
+
+/*////////////////////////////////////////////////////////////////////////////////////////////////*/
+
+.footer-title{
+
+    background-color: turquoise;
+    text-align: left;
+    padding-left: 10%;
+    color: white;
+    max-width: 50%;
+    box-shadow: 1px 1px 5px 3px rgba(100, 100, 200, 0.5);
+    margin: 30px;
+    
+}
+
+.container-footer-logo{
+
+    display: flex;
+
+    background-color: white;
+    
+    justify-self: center;
+    justify-content: center;
+    align-content: center;
+
+    gap: 20px;
+    box-shadow: 1px 1px 5px 3px rgba(100, 100, 200, 0.5);
+    padding: 20px;
+    min-width: 40%;
+}
+
+.container-footer-logo img{
+
+    max-width: 100%;
+    object-fit: contain;
+    align-self: center;
+    width: 200px;
+    height: 100px; 
+    cursor: pointer; 
+}
+
+.footer-logo-item{
+    
+    display: flex;
+
+    justify-content: center;
+    align-content: center;
+
+    width: 10%;
+    
+    flex-wrap: nowrap;
+    flex-shrink: 1;
+    flex-grow: 1;
+    flex-basis: 20%;
+    
+
+}   
