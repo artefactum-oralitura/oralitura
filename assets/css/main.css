@@ -1,0 +1,31 @@
+/* ----------------------------------------------------
+   Estilos Base 
+   ---------------------------------------------------- */
+@import url("/assets/css/base/style.css"); 
+
+
+/* ----------------------------------------------------
+   Componentes de Pagina Principal
+   ---------------------------------------------------- */
+@import url("/assets/css/ui/layout-main.css");
+@import url("/assets/css/ui/gallery-main.css");
+@import url("/assets/css/ui/navbar-main.css"); 
+@import url("/assets/css/base/text-style.css");
+
+
+@import url("/assets/css/ui/modal-laboratorio.css");
+@import url("/assets/css/ui/el-laboratiorio.css");
+
+
+/* ----------------------------------------------------
+   Componentes de paginas de murales
+   ---------------------------------------------------- */
+@import url("/assets/css/ui/navbar_murales.css");
+@import url("/assets/css/murales/mural-main.css");   
+@import url("/assets/css/murales/mural_epopeya.css");
+@import url("/assets/css/murales/mural_soma.css");
+@import url("/assets/css/murales/hotspots-position-soma.css");
+@import url("/assets/css/murales/hotspots-position-epopeya.css");
+@import url("/assets/css/ui/reproductor.css");
+
+
